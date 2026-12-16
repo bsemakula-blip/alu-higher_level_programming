@@ -2,6 +2,7 @@
 import random
 number = random.randint(-10, 10)
 
+
 def main():
     if number < 0:
         result = "is negative"
