@@ -9,4 +9,4 @@ def main():
             print("{:c}".format(start), end="")
 
 if __name__ == "__main__":
-    main()     
+    main()
