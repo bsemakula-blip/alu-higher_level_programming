@@ -13,5 +13,4 @@ def main():
     print(f"{number} {result}")
 
 
-
 main()
