@@ -3,8 +3,5 @@
 
 def print_last_digit(number):
     lastn = abs(number) % 10
-    if lastn < 0:
-        print(-lastn)
-    else:
-        print(lastn)
-
+    print(lastn, end="")
+    return lastn
