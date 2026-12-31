@@ -3,6 +3,7 @@
 
 from sys import argv
 
+
 def main():
     num = len(argv) - 1
 
